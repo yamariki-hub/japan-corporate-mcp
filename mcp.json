@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "japan-corporate": {
+      "command": "japan-corporate-mcp",
+      "env": {
+        "GBIZINFO_API_TOKEN": "${GBIZINFO_API_TOKEN}",
+        "EDINET_SUBSCRIPTION_KEY": "${EDINET_SUBSCRIPTION_KEY}",
+        "ESTAT_APP_ID": "${ESTAT_APP_ID}"
+      }
+    }
+  }
+}

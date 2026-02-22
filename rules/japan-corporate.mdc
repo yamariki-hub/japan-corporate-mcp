@@ -1,0 +1,15 @@
+---
+title: Japan Corporate Data
+description: Guidelines for using Japan Corporate Data MCP tools
+globs: ["**/*"]
+alwaysApply: false
+---
+
+When the user asks about Japanese companies, use the japan-corporate MCP tools:
+
+1. First search by company name with `search_company` to get the corporate number
+2. Then use the corporate number to fetch details: `get_company_info`, `get_company_finance`, `get_company_patents`, `get_company_subsidies`, `get_company_procurement`
+3. For listed companies' securities reports, use `get_edinet_reports`
+4. For government statistics, use `get_statistics`
+
+Corporate numbers (法人番号) are 13-digit identifiers unique to each Japanese legal entity.

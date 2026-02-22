@@ -1,0 +1,15 @@
+{
+  "name": "japan-corporate-mcp",
+  "displayName": "Japan Corporate Data",
+  "version": "0.1.0",
+  "description": "Search Japanese companies, financials, patents, subsidies and government statistics via official government APIs (gBizINFO, EDINET, e-Stat)",
+  "author": {
+    "name": "yamariki-hub"
+  },
+  "repository": "https://github.com/yamariki-hub/japan-corporate-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["japan", "corporate", "company", "finance", "patent", "gbizinfo", "edinet", "estat", "mcp"],
+  "category": "data",
+  "tags": ["japan", "business", "government-data"]
+}

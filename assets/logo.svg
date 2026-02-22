@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#1a1a2e"/>
+  <circle cx="64" cy="38" r="14" fill="#e63946"/>
+  <rect x="30" y="62" width="68" height="8" rx="4" fill="#f1faee"/>
+  <rect x="30" y="78" width="52" height="6" rx="3" fill="#a8dadc"/>
+  <rect x="30" y="92" width="40" height="6" rx="3" fill="#457b9d"/>
+  <text x="64" y="118" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f1faee">JP Corp</text>
+</svg>
