@@ -1,0 +1,28 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      gbizinfoApiToken:
+        type: string
+        title: gBizINFO API Token
+        description: API token for gBizINFO (経産省). Get one at https://info.gbiz.go.jp/hojin/api_registration
+      edinetSubscriptionKey:
+        type: string
+        title: EDINET Subscription Key
+        description: Subscription key for EDINET API (金融庁).
+      estatAppId:
+        type: string
+        title: e-Stat App ID
+        description: Application ID for e-Stat API (総務省). Get one at https://www.e-stat.go.jp/api/
+    required:
+      - gbizinfoApiToken
+  commandFunction: |-
+    (config) => ({
+      command: "japan-corporate-mcp",
+      env: {
+        GBIZINFO_API_TOKEN: config.gbizinfoApiToken,
+        EDINET_SUBSCRIPTION_KEY: config.edinetSubscriptionKey || "",
+        ESTAT_APP_ID: config.estatAppId || ""
+      }
+    })
