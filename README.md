@@ -17,6 +17,10 @@ MCP Server for Japanese corporate data — search companies, financials, patents
 | `get_edinet_reports` | Securities reports (有価証券報告書) | EDINET |
 | `get_statistics` | Government statistics search | e-Stat |
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/yamariki-hub-japan-corporate-mcp).
+
 ## Installation / インストール
 
 ```bash
